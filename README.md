@@ -4,7 +4,7 @@
 
 Replace manual paper logbooks with a simple digital system that lets AASTU gate security and library staff register laptops, verify their owners, and track check-ins and check-outs quickly and accurately.
 
-## Scrum Roles
+## The Scrum Roles
 
 - **Product Owner:** Baptist John
 - **Scrum Master:** Besufikad Asegid
